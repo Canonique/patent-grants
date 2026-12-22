@@ -6,13 +6,15 @@
 The Canonique Patent Grant gives everyone who receives Canonique's software a license to the patents Canonique holds
 on it, royalty-free and for good. It is a permission of its own, beside the copyright license of each project, and
 works with any of them: MIT, MIT-0, LGPL-3.0, AGPL-3.0, EPL-2.0 or another. This repository holds its canonical texts; the canonical
-text is also at https://storage.canonique.co/licenses/canonique-patent-grant/1.0/AdditionRef-Canonique-Patent-Grant-1.0.txt.
+text is also at https://storage.canonique.co/licenses/canonique-patent-grant/1.1/AdditionRef-Canonique-Patent-Grant-1.1.txt.
 
-It is derived from the Progmasoft Patent Grant 1.1: only the publisher and the canonical text location differ.
+Version 1.0 is the Progmasoft Patent Grant 1.1 with another publisher and another place of its text. Version 1.1 is
+clearer and wider in four places, which the [changelog](CHANGELOG.md) lists.
 
 | Version | Text | SHA-256 | State |
 | --- | --- | --- | --- |
-| 1.0 | [AdditionRef-Canonique-Patent-Grant-1.0.txt](AdditionRef-Canonique-Patent-Grant-1.0.txt) | `b66cf59691d33ed997957347b5d068721e8c8d8f76f6dd15bd5ae37ebb4e1d1a` | current |
+| 1.1 | [AdditionRef-Canonique-Patent-Grant-1.1.txt](AdditionRef-Canonique-Patent-Grant-1.1.txt) | `d2153de00b13484c2c1f935f3175c2aa871ce904bf267399f2e1e093155842f5` | current |
+| 1.0 | [AdditionRef-Canonique-Patent-Grant-1.0.txt](AdditionRef-Canonique-Patent-Grant-1.0.txt) | `b66cf59691d33ed997957347b5d068721e8c8d8f76f6dd15bd5ae37ebb4e1d1a` | earlier; still valid where it is used |
 
 ## What the grant says
 
@@ -20,7 +22,8 @@ It is derived from the Progmasoft Patent Grant 1.1: only the publisher and the c
   use, sell, import and pass on the software, worldwide, without fee or registration (Section 3).
 - **Every recipient** gets it directly from Canonique, through any number of copies (Section 4).
 - **Only Canonique's own code** is covered: not third-party code, not a recipient's changes, and not a combination
-  with other software unless Canonique names that combination (Sections 1 and 5).
+  with other software unless Canonique names that combination. The license for the software itself stays when it is
+  used with other software (Sections 1 and 5).
 - **Defensive termination.** Whoever sues claiming that the software itself infringes a patent loses the patent
   license from the day the suit is filed. Notices, standards work, defenses and counterclaims do not count, and
   withdrawing the claim within sixty days restores it (Section 6).
@@ -31,16 +34,16 @@ It is derived from the Progmasoft Patent Grant 1.1: only the publisher and the c
 
 A repository is covered when it has a `PATENTS.md` that names the grant and carries its text (Section 9):
 
-1. Copy the text of the current version into `LICENSES/AdditionRef-Canonique-Patent-Grant-1.0.txt`, unchanged; its
+1. Copy the text of the current version into `LICENSES/AdditionRef-Canonique-Patent-Grant-1.1.txt`, unchanged; its
    SHA-256 is the one above.
 2. Add `PATENTS.md` at the root:
 
    ```markdown
    # Canonique Patent Grant
 
-   Project-owned software in this repository is covered by the Canonique Patent Grant, Version 1.0, identified as
-   `AdditionRef-Canonique-Patent-Grant-1.0`. Its canonical text is
-   [LICENSES/AdditionRef-Canonique-Patent-Grant-1.0.txt](LICENSES/AdditionRef-Canonique-Patent-Grant-1.0.txt), as
+   Project-owned software in this repository is covered by the Canonique Patent Grant, Version 1.1, identified as
+   `AdditionRef-Canonique-Patent-Grant-1.1`. Its canonical text is
+   [LICENSES/AdditionRef-Canonique-Patent-Grant-1.1.txt](LICENSES/AdditionRef-Canonique-Patent-Grant-1.1.txt), as
    published in [Canonique/patent-grants](https://github.com/Canonique/patent-grants).
 
    This notice is what makes the grant apply (Section 9 of the grant). The SPDX expressions of the files name their
@@ -54,7 +57,7 @@ A repository is covered when it has a `PATENTS.md` that names the grant and carr
    ```
 
 3. Say so in the license section of the README: "Canonique's own code is also covered by the Canonique Patent Grant
-   1.0; see PATENTS.md."
+   1.1; see PATENTS.md."
 
 **The grant stays out of SPDX expressions.** A file says `SPDX-License-Identifier: MIT`, not `MIT AND ...` or
 `MIT WITH ...`: the grant needs no identifier in the files to apply, and a nonstandard expression would make license
