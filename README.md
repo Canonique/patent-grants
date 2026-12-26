@@ -72,3 +72,5 @@ replacing its copy and its `PATENTS.md`; what it published under an earlier vers
 
 The texts may be copied and distributed, unchanged, under [CC BY-ND 4.0](LICENSE.txt). Participation follows the
 [Code of Conduct](CODE_OF_CONDUCT.md).
+
+The original `CC-BY-ND-4.0` patent grant files remain unchanged. Companion files (`AdditionRef-Canonique-Patent-Grant-<version>_License-PL.txt`) with identical operative terms are also published under [License-PL 1.0 or any later version](https://storage.canonique.co/licenses/license-pl/1.0/LICENSE-1.0.txt).
